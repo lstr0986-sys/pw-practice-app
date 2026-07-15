@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5868","parametrized methods @smoke","chromium","2026-05-14","passed","2026-05-14","","tests\usePageObjects.spec.ts","",""
+"","8248","Navigate to form page @smoke @regression","chromium","2026-05-14","passed","2026-05-14","","tests\usePageObjects.spec.ts","",""

@@ -1,0 +1,1 @@
+[{"uid":"2833f6806a355c73","name":"parametrized methods @smoke","time":{"start":1778804751870,"stop":1778804757738,"duration":5868},"status":"passed","severity":"normal"},{"uid":"221f1f7431269be5","name":"Navigate to form page @smoke @regression","time":{"start":1778804742930,"stop":1778804751178,"duration":8248},"status":"passed","severity":"normal"}]
