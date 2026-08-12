@@ -1,6 +1,8 @@
 import {test, expect} from '@playwright/test'
 import { PageManager } from '../page-objects/pageManager'
 import {faker} from '@faker-js/faker'
+import { argosScreenshot } from "@argos-ci/playwright";
+
 
 test.beforeEach(async({page}) => {
     await page.goto('/')
@@ -35,6 +37,8 @@ test('parametrized methods @smoke', async({page}) => {
 test.only('testing with argos ci', async({page}) => {
     const pm = new PageManager(page)
     await pm.navigateTo().formLayoutsPage()
+    await argosScreenshot(page, "Form layouts page");
     await pm.navigateTo().datepickerPage()
+    await argosScreenshot(page, "Datepicker page");
 })
 
